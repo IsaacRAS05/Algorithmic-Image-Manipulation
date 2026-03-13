@@ -1,0 +1,10 @@
+Filter,Method,Mean Time (s),Std (s),Speedup vs Pure Python (x)
+Gaussian,NumPy+Cython,0.005042,0.000578,90.29
+Gaussian,NumPy,0.010222,0.000391,44.54
+Gaussian,Pure Python,0.455292,0.009488,1.0
+Median,NumPy+Cython,0.016041,9.5e-05,26.94
+Median,NumPy,0.016606,7.4e-05,26.03
+Median,Pure Python,0.432192,0.012957,1.0
+Sobel,NumPy+Cython,0.006545,0.000217,96.06
+Sobel,NumPy,0.018548,0.000312,33.9
+Sobel,Pure Python,0.628746,0.005382,1.0
